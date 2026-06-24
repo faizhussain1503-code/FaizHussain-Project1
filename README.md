@@ -1,2 +1,4 @@
-# FaizHussain-Project1
+# FaizHussain-Project
 My First GitHub Repository
+<br>
+Author- Mohammad Faiz
